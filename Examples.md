@@ -1,1 +1,1 @@
-Check sources of our [tester project](tester-webapp), where you should find all what you need.
+Check sources of our [tester project](../blob/master/tester-webapp), where you should find all what you need.
